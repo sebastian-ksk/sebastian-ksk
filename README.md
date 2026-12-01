@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://sebastianlabs.tech/"><img src="https://img.shields.io/badge/sebastianlabs.tech-0f2027?style=for-the-badge&logo=googlechrome&logoColor=36BCF7"/></a>
   <a href="https://linkedin.com/in/juan-sebastian-castellanos-29463716a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:castellanospsebastian@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Colombia-FCD116?style=for-the-badge&logo=googlemaps&logoColor=003893"/>
@@ -90,30 +91,39 @@ Device-to-cloud backends with web and mobile dashboards for monitoring connected
 </table>
 
 <!-- ═══════════════════════════ SIDE PROJECTS ═══════════════════════════ -->
-<h2>🚀 Side projects</h2>
+<h2>🚀 My products</h2>
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
-<img src="https://img.icons8.com/fluency/96/compass.png" width="56"/><br>
-<b>Travel & discovery app</b><br>
-<sub>A mobile app for exploring places, with gamification, badges, and trips. It has a .NET API, Redis caching, and an admin dashboard. Reached public beta.</sub><br><br>
-<img src="https://skillicons.dev/icons?i=flutter,dotnet,nextjs,redis,postgres" height="28"/>
+<td width="50%" valign="top" align="center">
+<a href="https://exploradores.co"><img src="https://img.icons8.com/fluency/96/compass.png" width="64"/></a><br>
+<h3><a href="https://exploradores.co">🧭 Exploradores</a></h3>
+<sub>A travel app that turns the map of Colombia into your personal travel diary. Log the municipalities you visit, watch the map fill in, and unlock regional pets along the way.</sub><br><br>
+<img src="https://skillicons.dev/icons?i=flutter,dotnet,postgres,androidstudio,nextjs" height="32"/><br><br>
+<a href="https://exploradores.co"><img src="https://img.shields.io/badge/Visit-exploradores.co-2E7D32?style=flat-square&logo=googlemaps&logoColor=white"/></a>
+<a href="https://sebastianlabs.tech/project/exploradores"><img src="https://img.shields.io/badge/Case_study-36BCF7?style=flat-square&logo=readme&logoColor=white"/></a><br>
+<img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP_server-000000?style=flat-square&logo=anthropic&logoColor=white"/>
 </td>
-<td width="33%" valign="top" align="center">
-<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="56"/><br>
-<b>Personal knowledge system + MCP</b><br>
-<sub>My own backend and admin panel for notes, logs, and projects, exposed through an <b>MCP server</b> so AI assistants can read from it and write to it.</sub><br><br>
-<img src="https://skillicons.dev/icons?i=dotnet,react,ts,docker" height="28"/>
-</td>
-<td width="33%" valign="top" align="center">
-<img src="https://img.icons8.com/fluency/96/server.png" width="56"/><br>
-<b>Self-hosted infrastructure</b><br>
-<sub>A VPS with a reverse proxy, container management, and automated Docker deployments, plus a Linux home server.</sub><br><br>
-<img src="https://skillicons.dev/icons?i=docker,linux,fedora,nginx,bash" height="28"/>
+<td width="50%" valign="top" align="center">
+<a href="https://tuslukitas.com/"><img src="https://img.icons8.com/fluency/96/money-bag.png" width="64"/></a><br>
+<h3><a href="https://tuslukitas.com/">💰 Tus Lukitas</a></h3>
+<sub>A personal finance app that follows your <b>pay cycle</b> instead of the calendar month. I built it because no existing tool matched how I actually manage my money.</sub><br><br>
+<img src="https://skillicons.dev/icons?i=dotnet,mongodb,nextjs,ts,tailwind" height="32"/><br><br>
+<a href="https://tuslukitas.com/"><img src="https://img.shields.io/badge/Visit-tuslukitas.com-F9A825?style=flat-square&logo=cashapp&logoColor=white"/></a>
+<a href="https://sebastianlabs.tech/project/tuslukitas"><img src="https://img.shields.io/badge/Case_study-36BCF7?style=flat-square&logo=readme&logoColor=white"/></a><br>
+<img src="https://img.shields.io/badge/MCP_server-000000?style=flat-square&logo=anthropic&logoColor=white"/>
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <a href="https://sebastianlabs.tech/">
+    <img src="https://img.shields.io/badge/🧪_See_all_my_projects_at-sebastianlabs.tech-0f2027?style=for-the-badge&labelColor=203a43"/>
+  </a>
+</p>
+
+<p align="center"><sub>Everything runs on my own self-hosted infrastructure: a VPS with a reverse proxy and Dockerized deployments 🐳</sub></p>
 
 <!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
 <h2>🛠️ Tech stack</h2>
@@ -168,7 +178,7 @@ Device-to-cloud backends with web and mobile dashboards for monitoring connected
 
 Soy **ingeniero electrónico** y desarrollador fullstack. Empecé con hardware y soluciones **IoT**, y hoy me enfoco en sistemas backend con **.NET**, microservicios orientados a eventos y las apps web y móviles que los consumen.
 
-He trabajado en plataformas de **facturación electrónica**, ventas **B2B al por mayor**, **back office de retail** y **documentación regulatoria** para la industria química. En mis proyectos personales construyo apps móviles, servidores MCP para IA y mi propia infraestructura self-hosted.
+He trabajado en plataformas de **facturación electrónica**, ventas **B2B al por mayor**, **back office de retail** y **documentación regulatoria** para la industria química. Tengo dos productos propios: **[Exploradores](https://exploradores.co)**, una app que convierte el mapa de Colombia en tu diario de viajes, y **[Tus Lukitas](https://tuslukitas.com/)**, una app de finanzas personales que se organiza por ciclo de pago y no por mes calendario. Mira todo en **[sebastianlabs.tech](https://sebastianlabs.tech/)**.
 
 </details>
 
