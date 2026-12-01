@@ -1,95 +1,178 @@
-<h1 align="center">Hi 👋, I'm Juan Sebastián Castellanos</h1>
-<h3 align="center">Electronic Engineer · Fullstack Developer · .NET & Distributed Systems</h3>
-
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <a href="https://linkedin.com/in/juan-sebastian-castellanos-29463716a" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:castellanospsebastian@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/📍_Medellín,_Colombia-222?style=for-the-badge" alt="Location"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Juan%20Sebasti%C3%A1n%20Castellanos&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Electronic%20Engineer%20%E2%80%A2%20Fullstack%20Developer&descAlignY=56&descSize=18" alt="header"/>
 </p>
 
----
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=620&lines=Backend+systems+with+.NET+%26+C%23;Event-driven+microservices+%E2%9A%A1;Mobile+apps+with+Flutter+%F0%9F%93%B1;Self-hosting+everything+I+build+%F0%9F%90%B3;Building+AI-powered+tools+%F0%9F%A4%96" alt="Typing SVG"/>
+  </a>
+</p>
 
-## 🧑‍💻 About me
+<p align="center">
+  <a href="https://linkedin.com/in/juan-sebastian-castellanos-29463716a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:castellanospsebastian@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Colombia-FCD116?style=for-the-badge&logo=googlemaps&logoColor=003893"/>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS"/>
+</p>
 
-I'm an Electronic Engineer turned software developer. I build **backend-heavy systems in .NET/C#**, with frontends in React and mobile apps in Flutter, and I like running what I build on my own infrastructure.
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+<h2>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"/> About me
+</h2>
 
-- 🏢 **Now:** Fullstack Developer at **[Siigo](https://www.siigo.com)**, working on the back office for **electronic invoicing**: .NET microservices, Kafka, and Kubernetes.
-- 🖨️ **Before:** **HP Colombia**, building a deal-based wholesale sales platform (fast deals with automatic discounts, plus large deals with an evaluation and approval workflow) using .NET and React.
-- 🧪 **Also built:** retail back-office tools, a compliance documentation system for INVIMA filings aimed at small chemical companies, and IoT solutions for web and mobile.
-- 🌱 **Exploring:** AI agents and MCP servers, MuleSoft, and self-hosting.
-- 💬 **Ask me about:** .NET, event-driven architecture, React, Flutter, Docker.
+<table>
+<tr>
+<td width="60%" valign="top">
 
+I'm an **Electronic Engineer** who fell in love with software. I started out wiring sensors and building **IoT solutions**, and today I design and build **backend-heavy systems**: APIs, microservices, and event-driven pipelines, plus the web and mobile apps that sit on top of them.
+
+I like owning a product end to end. That means modeling the domain, writing the code, shipping it on my own infrastructure, and keeping an eye on it in production.
+
+```csharp
+public class Sebastian : Engineer
+{
+    public string Role       => "Fullstack Developer";
+    public string[] Core     => [".NET", "C#", "Microservices"];
+    public string[] Front    => ["React", "Next.js", "Flutter"];
+    public string[] Infra    => ["Docker", "Kubernetes", "Kafka"];
+    public string Learning   => "AI agents & MCP servers";
+    public string Motto      => "Build it, ship it, own it.";
+}
+```
+
+</td>
+<td width="40%" valign="top" align="center">
+  <img src="https://raw.githubusercontent.com/SamirPaulb/SamirPaulb/main/assets/images/coding.gif" width="100%" alt="coding"/>
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ EXPERIENCE ═══════════════════════════ -->
+<h2>💼 What I've worked on</h2>
+
+<table>
+<tr>
+<td align="center" width="90"><img src="https://img.icons8.com/fluency/64/bill.png" width="48"/></td>
+<td>
+<b>Electronic invoicing platform</b> · <i>Accounting SaaS</i><br>
+Back-office services for a high-volume e-invoicing product: .NET microservices, Kafka-based messaging, orchestrator/worker processes, and workloads running on Kubernetes.
+</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.icons8.com/fluency/64/handshake.png" width="48"/></td>
+<td>
+<b>B2B wholesale sales platform</b> · <i>Global tech company</i><br>
+Deal-based selling tool for wholesale partners. Fast deals apply discounts automatically, while large deals go through an evaluation and approval workflow. Built with .NET and React, with data storage and visualization integrations.
+</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.icons8.com/fluency/64/shop.png" width="48"/></td>
+<td>
+<b>Retail back office</b><br>
+Internal tools for managing day-to-day retail operations.
+</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.icons8.com/fluency/64/test-tube.png" width="48"/></td>
+<td>
+<b>Regulatory compliance documentation</b><br>
+A system that helps small chemical manufacturers prepare and track the documentation required for health-authority filings.
+</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.icons8.com/fluency/64/electronics.png" width="48"/></td>
+<td>
+<b>IoT solutions</b><br>
+Device-to-cloud backends with web and mobile dashboards for monitoring connected hardware.
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ SIDE PROJECTS ═══════════════════════════ -->
+<h2>🚀 Side projects</h2>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<img src="https://img.icons8.com/fluency/96/compass.png" width="56"/><br>
+<b>Travel & discovery app</b><br>
+<sub>A mobile app for exploring places, with gamification, badges, and trips. It has a .NET API, Redis caching, and an admin dashboard. Reached public beta.</sub><br><br>
+<img src="https://skillicons.dev/icons?i=flutter,dotnet,nextjs,redis,postgres" height="28"/>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="56"/><br>
+<b>Personal knowledge system + MCP</b><br>
+<sub>My own backend and admin panel for notes, logs, and projects, exposed through an <b>MCP server</b> so AI assistants can read from it and write to it.</sub><br><br>
+<img src="https://skillicons.dev/icons?i=dotnet,react,ts,docker" height="28"/>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="https://img.icons8.com/fluency/96/server.png" width="56"/><br>
+<b>Self-hosted infrastructure</b><br>
+<sub>A VPS with a reverse proxy, container management, and automated Docker deployments, plus a Linux home server.</sub><br><br>
+<img src="https://skillicons.dev/icons?i=docker,linux,fedora,nginx,bash" height="28"/>
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
+<h2>🛠️ Tech stack</h2>
+
+<table align="center">
+<tr>
+<td align="center" width="140"><b>⚙️ Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,nestjs,express,python,kafka" /></td>
+</tr>
+<tr>
+<td align="center"><b>🎨 Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,figma" /></td>
+</tr>
+<tr>
+<td align="center"><b>📱 Mobile</b></td>
+<td><img src="https://skillicons.dev/icons?i=flutter,dart,react" /></td>
+</tr>
+<tr>
+<td align="center"><b>🗄️ Data</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase" /> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" height="48" style="background:#fff;border-radius:10px"/></td>
+</tr>
+<tr>
+<td align="center"><b>☁️ Cloud & DevOps</b></td>
+<td><img src="https://skillicons.dev/icons?i=docker,kubernetes,azure,gcp,linux,grafana,git,github" /></td>
+</tr>
+<tr>
+<td align="center"><b>🔌 Hardware</b></td>
+<td><img src="https://skillicons.dev/icons?i=arduino,matlab,raspberrypi" /></td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+<h2>📊 GitHub activity</h2>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+</p>
+
+<!-- ═══════════════════════════ ES ═══════════════════════════ -->
 <details>
-<summary>🇨🇴 En español</summary>
+<summary><b>🇨🇴 Versión en español</b></summary>
 <br>
-Ingeniero electrónico y desarrollador fullstack. Hoy trabajo en <b>Siigo</b> en el back office de facturación electrónica con .NET, Kafka y Kubernetes. Antes estuve en <b>HP Colombia</b> construyendo una plataforma de ventas al por mayor basada en deals. En mis ratos libres construyo productos propios (apps móviles, backends y servidores MCP) y los despliego en mi propia infraestructura.
+
+Soy **ingeniero electrónico** y desarrollador fullstack. Empecé con hardware y soluciones **IoT**, y hoy me enfoco en sistemas backend con **.NET**, microservicios orientados a eventos y las apps web y móviles que los consumen.
+
+He trabajado en plataformas de **facturación electrónica**, ventas **B2B al por mayor**, **back office de retail** y **documentación regulatoria** para la industria química. En mis proyectos personales construyo apps móviles, servidores MCP para IA y mi propia infraestructura self-hosted.
+
 </details>
 
----
-
-## 🚀 Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🧭 **Exploradores** | Mobile app for discovering and "conquering" places across Colombia: curated places, badges, trips, and an admin panel. Reached beta. | Flutter · .NET 8 · Next.js · Redis · PostgreSQL |
-| 🧪 **SebastianLabs** | My personal system: backend, admin panel, and an **MCP server** so AI assistants can work with my notes, logs, and projects. | .NET · React · MCP |
-| 🖥️ **Self-hosted infra** | A VPS running Traefik and Portainer with Dockerized deployments, plus a Fedora home server. | Docker · Traefik · Linux |
-
----
-
-## 🛠️ Tech stack
-
-**Backend**
-<br>
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-
-**Frontend & Mobile**
-<br>
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Data**
-<br>
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-**Cloud & DevOps**
-<br>
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Hardware roots**
-<br>
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-
----
-
-## 📊 GitHub stats
-
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer"/>
 </p>
-
----
-
-<p align="center"><i>Open to conversations about backend architecture, product building, and remote opportunities.</i></p>
