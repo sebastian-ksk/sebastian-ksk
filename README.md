@@ -1,20 +1,95 @@
-<h1 align="center">Hi 👋, I'm JUAN SEBASTIAN CASTELLANOS</h1>
-<h3 align="center">I am an Electronic Engineer, Fullstack Developer</h3>
+<h1 align="center">Hi 👋, I'm Juan Sebastián Castellanos</h1>
+<h3 align="center">Electronic Engineer · Fullstack Developer · .NET & Distributed Systems</h3>
 
-- 🔭 I’m currently working on **Hewlett-Packard**
-
-- 🌱 I’m currently learning **.Net**
-
-- 💬 Ask me about **React, React-Native,NodeJs**
-
-- 📫 How to reach me **castellanospsebastian@gmail.com**
-
-- 📄 Know about my experiences [I'm Electronic Engineer specialized in software development, with experience in IoT solutions for web and mobile. Currently, I am a fullstack developer at Hewlett-Packard Company, working with .NET and React. I focus on developing and maintaining tools for wholesale sales, collaborating with interdisciplinary teams to integrate data storage and visualization systems, ensuring an optimal user experience. I am constantly learning and updating myself on emerging technologies, contributing innovative solutions to my projects. Soy un ingeniero electrónico especializado en desarrollo de software, tanto en el ámbito backend como frontend. He adquirido experiencia en el diseño e implementación de soluciones IoT a través de aplicaciones de backend para web y dispositivos móviles. Actualmente, formo parte del equipo de desarrollo de Hewlett-Packard Company, donde me desempeño como desarrollador fullstack utilizando tecnologías como .NET y React. En mi rol actual, me dedico al desarrollo y mantenimiento de herramientas para venta mayorista. Trabajo en estrecha colaboración con equipos interdisciplinarios para integrar sistemas de almacenamiento y visualización de datos, garantizando una experiencia de usuario fluida y eficiente. Además, me apasiona seguir aprendiendo y manteniéndome actualizado sobre las últimas tendencias tecnológicas, lo que me permite aportar soluciones innovadoras a los proyectos en los que participo.](Soy un ingeniero electrónico especializado en desarrollo de software, tanto en el ámbito backend como frontend. He adquirido experiencia en el diseño e implementación de soluciones IoT a través de aplicaciones de backend para web y dispositivos móviles. Actualmente, formo parte del equipo de desarrollo de Hewlett-Packard Company, donde me desempeño como desarrollador fullstack utilizando tecnologías como .NET y React. En mi rol actual, me dedico al desarrollo y mantenimiento de herramientas para venta mayorista. Trabajo en estrecha colaboración con equipos interdisciplinarios para integrar sistemas de almacenamiento y visualización de datos, garantizando una experiencia de usuario fluida y eficiente. Además, me apasiona seguir aprendiendo y manteniéndome actualizado sobre las últimas tendencias tecnológicas, lo que me permite aportar soluciones innovadoras a los proyectos en los que participo.)]
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/juan-sebastian-castellanos-29463716a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="juan-sebastian-castellanos-29463716a" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/juan-sebastian-castellanos-29463716a" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:castellanospsebastian@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/📍_Medellín,_Colombia-222?style=for-the-badge" alt="Location"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
+
+## 🧑‍💻 About me
+
+I'm an Electronic Engineer turned software developer. I build **backend-heavy systems in .NET/C#**, with frontends in React and mobile apps in Flutter, and I like running what I build on my own infrastructure.
+
+- 🏢 **Now:** Fullstack Developer at **[Siigo](https://www.siigo.com)**, working on the back office for **electronic invoicing**: .NET microservices, Kafka, and Kubernetes.
+- 🖨️ **Before:** **HP Colombia**, building a deal-based wholesale sales platform (fast deals with automatic discounts, plus large deals with an evaluation and approval workflow) using .NET and React.
+- 🧪 **Also built:** retail back-office tools, a compliance documentation system for INVIMA filings aimed at small chemical companies, and IoT solutions for web and mobile.
+- 🌱 **Exploring:** AI agents and MCP servers, MuleSoft, and self-hosting.
+- 💬 **Ask me about:** .NET, event-driven architecture, React, Flutter, Docker.
+
+<details>
+<summary>🇨🇴 En español</summary>
+<br>
+Ingeniero electrónico y desarrollador fullstack. Hoy trabajo en <b>Siigo</b> en el back office de facturación electrónica con .NET, Kafka y Kubernetes. Antes estuve en <b>HP Colombia</b> construyendo una plataforma de ventas al por mayor basada en deals. En mis ratos libres construyo productos propios (apps móviles, backends y servidores MCP) y los despliego en mi propia infraestructura.
+</details>
+
+---
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🧭 **Exploradores** | Mobile app for discovering and "conquering" places across Colombia: curated places, badges, trips, and an admin panel. Reached beta. | Flutter · .NET 8 · Next.js · Redis · PostgreSQL |
+| 🧪 **SebastianLabs** | My personal system: backend, admin panel, and an **MCP server** so AI assistants can work with my notes, logs, and projects. | .NET · React · MCP |
+| 🖥️ **Self-hosted infra** | A VPS running Traefik and Portainer with Dockerized deployments, plus a Fedora home server. | Docker · Traefik · Linux |
+
+---
+
+## 🛠️ Tech stack
+
+**Backend**
+<br>
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+
+**Frontend & Mobile**
+<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Data**
+<br>
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+**Cloud & DevOps**
+<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Hardware roots**
+<br>
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+---
+
+<p align="center"><i>Open to conversations about backend architecture, product building, and remote opportunities.</i></p>
